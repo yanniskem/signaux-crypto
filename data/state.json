@@ -2,23 +2,43 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1795917543583
+   "lastActive": 1795947282455
   },
   "ETH:rsi_bas": {
    "since": 1795813752962,
-   "lastActive": 1795917543583
+   "lastActive": 1795947282455
   },
   "DOT:rsi_bas": {
    "since": 1795813752962,
-   "lastActive": 1795917543583
+   "lastActive": 1795947282455
   },
   "AVAX:bas_90j": {
    "since": 1795870437892,
-   "lastActive": 1795917543583
+   "lastActive": 1795947282455
   },
   "DOT:bas_90j": {
    "since": 1795870437892,
-   "lastActive": 1795917543583
+   "lastActive": 1795947282455
+  },
+  "BTC:bas_90j": {
+   "since": 1795947282455,
+   "lastActive": 1795947282455
+  },
+  "ETH:bas_90j": {
+   "since": 1795947282455,
+   "lastActive": 1795947282455
+  },
+  "ADA:rsi_bas": {
+   "since": 1795947282455,
+   "lastActive": 1795947282455
+  },
+  "ADA:bas_90j": {
+   "since": 1795947282455,
+   "lastActive": 1795947282455
+  },
+  "AVAX:rsi_bas": {
+   "since": 1795947282455,
+   "lastActive": 1795947282455
   }
  }
 }
