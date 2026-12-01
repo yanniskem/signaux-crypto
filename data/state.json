@@ -8,17 +8,13 @@
    "since": 1795813752962,
    "lastActive": 1796089844723
   },
-  "DOT:rsi_bas": {
-   "since": 1795813752962,
-   "lastActive": 1796038104618
-  },
-  "AVAX:bas_90j": {
-   "since": 1795870437892,
-   "lastActive": 1796003684657
-  },
   "ETH:croix_mort": {
    "since": 1796089844723,
-   "lastActive": 1796089844723
+   "lastActive": 1796152031198
+  },
+  "DOT:envolee_24h": {
+   "since": 1796152031198,
+   "lastActive": 1796152031198
   }
  }
 }
