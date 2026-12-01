@@ -2,11 +2,11 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1796038104618
+   "lastActive": 1796089844723
   },
   "ETH:rsi_bas": {
    "since": 1795813752962,
-   "lastActive": 1796038104618
+   "lastActive": 1796089844723
   },
   "DOT:rsi_bas": {
    "since": 1795813752962,
@@ -15,6 +15,10 @@
   "AVAX:bas_90j": {
    "since": 1795870437892,
    "lastActive": 1796003684657
+  },
+  "ETH:croix_mort": {
+   "since": 1796089844723,
+   "lastActive": 1796089844723
   }
  }
 }
