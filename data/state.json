@@ -2,19 +2,19 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1796089844723
-  },
-  "ETH:rsi_bas": {
-   "since": 1795813752962,
-   "lastActive": 1796089844723
+   "lastActive": 1796225835754
   },
   "ETH:croix_mort": {
    "since": 1796089844723,
-   "lastActive": 1796152031198
+   "lastActive": 1796225835754
   },
   "DOT:envolee_24h": {
    "since": 1796152031198,
    "lastActive": 1796152031198
+  },
+  "SOL:croix_mort": {
+   "since": 1796225835754,
+   "lastActive": 1796225835754
   }
  }
 }
