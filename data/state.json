@@ -2,7 +2,7 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "ETH:croix_mort": {
    "since": 1796089844723,
@@ -10,7 +10,7 @@
   },
   "SOL:croix_mort": {
    "since": 1796225835754,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "BTC:chute_24h": {
    "since": 1796321035232,
@@ -18,19 +18,19 @@
   },
   "BTC:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "ETH:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "ETH:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "SOL:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "XRP:chute_24h": {
    "since": 1796321035232,
@@ -38,23 +38,59 @@
   },
   "XRP:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "XRP:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "ADA:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "AVAX:bas_90j": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
   },
   "LTC:croix_mort": {
    "since": 1796321035232,
-   "lastActive": 1796321035232
+   "lastActive": 1796377099545
+  },
+  "BTC:chute_7j": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "BTC:croix_mort": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "SOL:rsi_bas": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "ADA:rsi_bas": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "AVAX:rsi_bas": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "LINK:bas_90j": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "DOT:rsi_bas": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "DOT:bas_90j": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
+  },
+  "LTC:bas_90j": {
+   "since": 1796377099545,
+   "lastActive": 1796377099545
   }
  }
 }
