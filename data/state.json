@@ -2,19 +2,19 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "ETH:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "XRP:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "BTC:chute_7j": {
    "since": 1796377099545,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "BTC:croix_mort": {
    "since": 1796377099545,
@@ -34,19 +34,15 @@
   },
   "DOT:rsi_bas": {
    "since": 1796377099545,
-   "lastActive": 1796584447358
-  },
-  "DOT:bas_90j": {
-   "since": 1796377099545,
-   "lastActive": 1796521128486
+   "lastActive": 1796608258625
   },
   "XRP:chute_7j": {
    "since": 1796410741463,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "LTC:chute_7j": {
    "since": 1796410741463,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "LTC:rsi_bas": {
    "since": 1796410741463,
@@ -58,35 +54,31 @@
   },
   "SOL:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796552086066
+   "lastActive": 1796608258625
   },
   "DOGE:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796552086066
+   "lastActive": 1796608258625
   },
   "DOGE:rsi_bas": {
    "since": 1796435064571,
    "lastActive": 1796552086066
   },
-  "ADA:chute_7j": {
-   "since": 1796435064571,
-   "lastActive": 1796521128486
-  },
   "LINK:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "LINK:rsi_bas": {
    "since": 1796435064571,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "DOT:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "AVAX:croix_mort": {
    "since": 1796521128486,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "ETH:envolee_24h": {
    "since": 1796584447358,
@@ -98,7 +90,7 @@
   },
   "DOGE:envolee_24h": {
    "since": 1796584447358,
-   "lastActive": 1796584447358
+   "lastActive": 1796608258625
   },
   "AVAX:envolee_24h": {
    "since": 1796584447358,
