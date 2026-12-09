@@ -2,23 +2,23 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1794528797233,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "ETH:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "XRP:rsi_bas": {
    "since": 1796321035232,
-   "lastActive": 1796694745205
+   "lastActive": 1796774636978
   },
   "BTC:chute_7j": {
    "since": 1796377099545,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "DOT:rsi_bas": {
    "since": 1796377099545,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "XRP:chute_7j": {
    "since": 1796410741463,
@@ -26,27 +26,27 @@
   },
   "LTC:chute_7j": {
    "since": 1796410741463,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "SOL:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "DOGE:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "LINK:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "LINK:rsi_bas": {
    "since": 1796435064571,
-   "lastActive": 1796694745205
+   "lastActive": 1796774636978
   },
   "DOT:chute_7j": {
    "since": 1796435064571,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
   },
   "AVAX:croix_mort": {
    "since": 1796521128486,
@@ -62,7 +62,11 @@
   },
   "LINK:croix_mort": {
    "since": 1796694745205,
-   "lastActive": 1796735174566
+   "lastActive": 1796774636978
+  },
+  "LINK:bas_90j": {
+   "since": 1796774636978,
+   "lastActive": 1796774636978
   }
  }
 }
