@@ -2,7 +2,7 @@
  "seen": {
   "DOT:rsi_bas": {
    "since": 1796377099545,
-   "lastActive": 1796925530424
+   "lastActive": 1796980112560
   },
   "DOT:chute_7j": {
    "since": 1796435064571,
@@ -11,6 +11,18 @@
   "LINK:croix_mort": {
    "since": 1796694745205,
    "lastActive": 1796925530424
+  },
+  "BTC:rsi_bas": {
+   "since": 1796980112560,
+   "lastActive": 1796980112560
+  },
+  "LINK:rsi_bas": {
+   "since": 1796980112560,
+   "lastActive": 1796980112560
+  },
+  "LINK:bas_90j": {
+   "since": 1796980112560,
+   "lastActive": 1796980112560
   }
  }
 }
