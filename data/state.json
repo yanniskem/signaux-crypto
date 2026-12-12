@@ -2,23 +2,19 @@
  "seen": {
   "DOT:rsi_bas": {
    "since": 1796377099545,
-   "lastActive": 1796980112560
-  },
-  "BTC:rsi_bas": {
-   "since": 1796980112560,
-   "lastActive": 1796980112560
+   "lastActive": 1797103809628
   },
   "LINK:rsi_bas": {
    "since": 1796980112560,
-   "lastActive": 1796980112560
+   "lastActive": 1797103809628
   },
   "LINK:bas_90j": {
    "since": 1796980112560,
-   "lastActive": 1796980112560
+   "lastActive": 1797103809628
   },
   "LTC:envolee_7j": {
    "since": 1797045408987,
-   "lastActive": 1797045408987
+   "lastActive": 1797103809628
   }
  }
 }
