@@ -1,3 +1,8 @@
 {
- "seen": {}
+ "seen": {
+  "BTC:rsi_bas": {
+   "since": 1797338196040,
+   "lastActive": 1797338196040
+  }
+ }
 }
