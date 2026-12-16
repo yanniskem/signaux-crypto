@@ -2,7 +2,23 @@
  "seen": {
   "BTC:rsi_bas": {
    "since": 1797338196040,
-   "lastActive": 1797338196040
+   "lastActive": 1797402567724
+  },
+  "XRP:rsi_bas": {
+   "since": 1797402567724,
+   "lastActive": 1797402567724
+  },
+  "DOGE:rsi_bas": {
+   "since": 1797402567724,
+   "lastActive": 1797402567724
+  },
+  "LTC:envolee_24h": {
+   "since": 1797402567724,
+   "lastActive": 1797402567724
+  },
+  "LTC:envolee_7j": {
+   "since": 1797402567724,
+   "lastActive": 1797402567724
   }
  }
 }
