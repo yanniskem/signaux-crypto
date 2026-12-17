@@ -12,13 +12,9 @@
    "since": 1797402567724,
    "lastActive": 1797465479366
   },
-  "LTC:envolee_24h": {
-   "since": 1797402567724,
-   "lastActive": 1797402567724
-  },
   "LTC:envolee_7j": {
    "since": 1797402567724,
-   "lastActive": 1797402567724
+   "lastActive": 1797511948480
   },
   "BTC:chute_7j": {
    "since": 1797443670143,
@@ -71,6 +67,14 @@
   "DOT:rsi_bas": {
    "since": 1797443670143,
    "lastActive": 1797443670143
+  },
+  "ADA:envolee_24h": {
+   "since": 1797511948480,
+   "lastActive": 1797511948480
+  },
+  "LINK:envolee_24h": {
+   "since": 1797511948480,
+   "lastActive": 1797511948480
   }
  }
 }
