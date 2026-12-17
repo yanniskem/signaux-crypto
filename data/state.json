@@ -16,21 +16,9 @@
    "since": 1797402567724,
    "lastActive": 1797511948480
   },
-  "BTC:chute_7j": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
-  "BTC:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
   "ETH:rsi_bas": {
    "since": 1797443670143,
    "lastActive": 1797465479366
-  },
-  "ETH:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
   },
   "SOL:rsi_bas": {
    "since": 1797443670143,
@@ -48,33 +36,33 @@
    "since": 1797443670143,
    "lastActive": 1797465479366
   },
-  "ADA:rsi_bas": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
-  "ADA:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
-  "LINK:rsi_bas": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
-  "LINK:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
-  "DOT:rsi_bas": {
-   "since": 1797443670143,
-   "lastActive": 1797443670143
-  },
   "ADA:envolee_24h": {
    "since": 1797511948480,
-   "lastActive": 1797511948480
+   "lastActive": 1797531677319
   },
   "LINK:envolee_24h": {
    "since": 1797511948480,
-   "lastActive": 1797511948480
+   "lastActive": 1797531677319
+  },
+  "ETH:envolee_24h": {
+   "since": 1797531677319,
+   "lastActive": 1797531677319
+  },
+  "SOL:envolee_24h": {
+   "since": 1797531677319,
+   "lastActive": 1797531677319
+  },
+  "DOGE:envolee_24h": {
+   "since": 1797531677319,
+   "lastActive": 1797531677319
+  },
+  "AVAX:envolee_24h": {
+   "since": 1797531677319,
+   "lastActive": 1797531677319
+  },
+  "DOT:envolee_24h": {
+   "since": 1797531677319,
+   "lastActive": 1797531677319
   }
  }
 }
