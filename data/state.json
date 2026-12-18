@@ -1,40 +1,8 @@
 {
  "seen": {
-  "BTC:rsi_bas": {
-   "since": 1797338196040,
-   "lastActive": 1797465479366
-  },
-  "XRP:rsi_bas": {
-   "since": 1797402567724,
-   "lastActive": 1797465479366
-  },
-  "DOGE:rsi_bas": {
-   "since": 1797402567724,
-   "lastActive": 1797465479366
-  },
   "LTC:envolee_7j": {
    "since": 1797402567724,
    "lastActive": 1797547514401
-  },
-  "ETH:rsi_bas": {
-   "since": 1797443670143,
-   "lastActive": 1797465479366
-  },
-  "SOL:rsi_bas": {
-   "since": 1797443670143,
-   "lastActive": 1797465479366
-  },
-  "SOL:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797465479366
-  },
-  "XRP:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797465479366
-  },
-  "DOGE:bas_90j": {
-   "since": 1797443670143,
-   "lastActive": 1797465479366
   },
   "ADA:envolee_24h": {
    "since": 1797511948480,
