@@ -31,6 +31,10 @@
   "DOT:envolee_24h": {
    "since": 1797531677319,
    "lastActive": 1797547514401
+  },
+  "BTC:rsi_bas": {
+   "since": 1797586016185,
+   "lastActive": 1797586016185
   }
  }
 }
