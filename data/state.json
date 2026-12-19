@@ -1,25 +1,5 @@
 {
  "seen": {
-  "LTC:envolee_7j": {
-   "since": 1797402567724,
-   "lastActive": 1797547514401
-  },
-  "ADA:envolee_24h": {
-   "since": 1797511948480,
-   "lastActive": 1797547514401
-  },
-  "LINK:envolee_24h": {
-   "since": 1797511948480,
-   "lastActive": 1797547514401
-  },
-  "ETH:envolee_24h": {
-   "since": 1797531677319,
-   "lastActive": 1797547514401
-  },
-  "DOT:envolee_24h": {
-   "since": 1797531677319,
-   "lastActive": 1797547514401
-  },
   "BTC:rsi_bas": {
    "since": 1797586016185,
    "lastActive": 1797586016185
