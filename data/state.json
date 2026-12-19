@@ -3,6 +3,18 @@
   "BTC:rsi_bas": {
    "since": 1797586016185,
    "lastActive": 1797586016185
+  },
+  "ETH:envolee_24h": {
+   "since": 1797660414243,
+   "lastActive": 1797660414243
+  },
+  "SOL:envolee_24h": {
+   "since": 1797660414243,
+   "lastActive": 1797660414243
+  },
+  "DOGE:envolee_24h": {
+   "since": 1797660414243,
+   "lastActive": 1797660414243
   }
  }
 }
