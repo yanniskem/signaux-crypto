@@ -1,20 +1,3 @@
 {
- "seen": {
-  "ETH:envolee_24h": {
-   "since": 1797660414243,
-   "lastActive": 1797681592391
-  },
-  "SOL:envolee_24h": {
-   "since": 1797660414243,
-   "lastActive": 1797681592391
-  },
-  "DOGE:envolee_24h": {
-   "since": 1797660414243,
-   "lastActive": 1797681592391
-  },
-  "ADA:envolee_24h": {
-   "since": 1797681592391,
-   "lastActive": 1797681592391
-  }
- }
+ "seen": {}
 }
