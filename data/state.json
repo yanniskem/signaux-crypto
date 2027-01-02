@@ -1,3 +1,20 @@
 {
- "seen": {}
+ "seen": {
+  "XRP:bas_90j": {
+   "since": 1798860150402,
+   "lastActive": 1798860150402
+  },
+  "DOGE:bas_90j": {
+   "since": 1798860150402,
+   "lastActive": 1798860150402
+  },
+  "AVAX:bas_90j": {
+   "since": 1798860150402,
+   "lastActive": 1798860150402
+  },
+  "DOT:bas_90j": {
+   "since": 1798860150402,
+   "lastActive": 1798860150402
+  }
+ }
 }
