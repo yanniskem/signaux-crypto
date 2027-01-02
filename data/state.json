@@ -2,19 +2,27 @@
  "seen": {
   "XRP:bas_90j": {
    "since": 1798860150402,
-   "lastActive": 1798860150402
+   "lastActive": 1798888890156
   },
   "DOGE:bas_90j": {
    "since": 1798860150402,
-   "lastActive": 1798860150402
+   "lastActive": 1798888890156
   },
   "AVAX:bas_90j": {
    "since": 1798860150402,
-   "lastActive": 1798860150402
+   "lastActive": 1798888890156
   },
   "DOT:bas_90j": {
    "since": 1798860150402,
-   "lastActive": 1798860150402
+   "lastActive": 1798888890156
+  },
+  "ADA:chute_24h": {
+   "since": 1798888890156,
+   "lastActive": 1798888890156
+  },
+  "DOT:chute_24h": {
+   "since": 1798888890156,
+   "lastActive": 1798888890156
   }
  }
 }
